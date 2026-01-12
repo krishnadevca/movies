@@ -1,0 +1,21 @@
+.search {
+  margin: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 180px);
+  gap: 20px;
+}
+
+.card {
+  padding: 10px;
+  background: #f3f4f6;
+  border-radius: 8px;
+  text-align: center;
+}
+
+img {
+  width: 100%;
+  border-radius: 6px;
+}

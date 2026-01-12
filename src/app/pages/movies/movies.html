@@ -1,0 +1,30 @@
+<div class="container mt-4">
+
+  <h2 class="text-center mb-4">🎬 Popular Movies</h2>
+
+  <div class="input-group mb-4">
+    <input 
+      class="form-control"
+      [(ngModel)]="searchText"
+      placeholder="Search movies..."
+    />
+    <button class="btn btn-primary" (click)="searchMovie()">Search</button>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-3" *ngFor="let movie of movies">
+      <div class="card h-100 shadow">
+        <img 
+          *ngIf="movie.poster_path"
+          class="card-img-top"
+          [src]="'https://image.tmdb.org/t/p/w500' + movie.poster_path"
+        />
+        <div class="card-body">
+          <h6 class="card-title">{{ movie.title }}</h6>
+          <p class="small">⭐ {{ movie.vote_average }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
