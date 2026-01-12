@@ -1,14 +1,21 @@
-.home {
+.home-hero {
+  height: calc(100vh - 120px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  margin-top: 100px;
 }
 
-.btn {
-  display: inline-block;
-  margin-top: 20px;
-  background: #2563eb;
-  color: white;
-  padding: 12px 20px;
-  border-radius: 6px;
-  text-decoration: none;
+.hero-content h1 {
+  font-size: 42px;
+  color: #facc15;
+}
+
+.hero-content p {
+  margin: 16px 0;
+  color: #cbd5f5;
+}
+
+.hero-buttons a {
+  margin: 8px;
 }

@@ -1,0 +1,14 @@
+.details-container {
+  background: #020617;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.poster {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.title {
+  color: #facc15;
+}

@@ -1,2 +1,19 @@
-<app-navbar></app-navbar>
-<router-outlet></router-outlet>
+<nav class="navbar">
+  <div class="logo" routerLink="/">
+    🎬 MovieMania
+  </div>
+
+  <div class="nav-links">
+    <a routerLink="/">Home</a>
+    <a routerLink="/movies">Movies</a>
+    <a routerLink="/contact">Contact</a>
+  </div>
+</nav>
+
+<main class="app-content">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="footer">
+  © 2026 MovieMania. Built with ❤️ using Angular.
+</footer>

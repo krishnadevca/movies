@@ -11,17 +11,22 @@ export class AppService {
 
   constructor(private http: HttpClient) {}
 
-  // Get popular movies
   getPopularMovies() {
     return this.http.get(
       `${this.baseUrl}/movie/popular?api_key=${this.apiKey}`
     );
   }
 
-  // Search movies
   searchMovies(query: string) {
     return this.http.get(
       `${this.baseUrl}/search/movie?api_key=${this.apiKey}&query=${query}`
+    );
+  }
+
+  // ✅ ADD THIS
+  getMovieDetails(id: number) {
+    return this.http.get(
+      `${this.baseUrl}/movie/${id}?api_key=${this.apiKey}`
     );
   }
 }

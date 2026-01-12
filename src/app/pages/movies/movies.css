@@ -1,21 +1,15 @@
-.search {
-  margin: 20px;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, 180px);
-  gap: 20px;
-}
-
 .card {
-  padding: 10px;
-  background: #f3f4f6;
-  border-radius: 8px;
-  text-align: center;
+  background: #020617;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.08);
 }
 
-img {
-  width: 100%;
-  border-radius: 6px;
+.card-img-top {
+  height: 260px;
+  object-fit: cover;
+}
+
+.card-body {
+  text-align: center;
+  padding: 10px;
 }

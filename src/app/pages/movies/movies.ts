@@ -1,15 +1,18 @@
 import { ChangeDetectorRef, Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { RouterModule } from '@angular/router';  
 import { AppService } from '../../services/services';
+
 
 @Component({
   standalone: true,
   selector: 'app-movies',
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule, RouterModule],
   templateUrl: './movies.html',
   styleUrls: ['./movies.css']
 })
+
 export class MoviesPage implements OnInit {
 
   movies: any[] = [];

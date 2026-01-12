@@ -1,0 +1,35 @@
+<div *ngIf="loading" class="text-center mt-5">
+  <div class="spinner-border text-warning"></div>
+</div>
+
+
+<div *ngIf="movie" class="container mt-4">
+
+  <button class="btn btn-outline-light back-btn" routerLink="/movies">
+    ⬅ Back
+  </button>
+
+  <div class="details-container row align-items-center">
+
+    <div class="col-md-4 mb-3">
+      <img 
+        class="poster"
+        [src]="'https://image.tmdb.org/t/p/w500' + movie.poster_path"
+      />
+    </div>
+
+    <div class="col-md-8">
+      <h2 class="title">{{ movie.title }}</h2>
+
+      <div class="mb-2">
+        <span class="tag">⭐ {{ movie.vote_average }}</span>
+        <span class="tag">{{ movie.runtime }} mins</span>
+        <span class="tag">{{ movie.release_date }}</span>
+      </div>
+
+      <p class="overview">{{ movie.overview }}</p>
+    </div>
+
+  </div>
+
+</div>
